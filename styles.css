@@ -425,6 +425,7 @@ h3 { font-size: 1.6rem; margin-bottom: .5rem; }
   .nav-toggle.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
   .about-body, .contact { grid-template-columns: 1fr; gap: 3rem; }
+  .hero-logo { width: 300px; }
   .about-stats { flex-direction: row; flex-wrap: wrap; }
   .stat { flex: 1 1 140px; }
 
@@ -441,6 +442,12 @@ h3 { font-size: 1.6rem; margin-bottom: .5rem; }
 
 @media (max-width: 560px) {
   .section { padding: 4.5rem 0; }
+  .logo img { height: 18px; }
+  .nav { height: 60px; }
+  .nav-links { inset: 60px 0 auto 0; }
+  .hero-logo { width: 210px; }
+  .logo-block { margin-bottom: 1.8rem; }
+  .tagline { font-size: .8rem; letter-spacing: .25em; }
   .class-row { grid-template-columns: 1fr; gap: .15rem; }
   .hours-day:last-child { grid-column: 1 / -1; }
   .map-embed { height: 300px; }
