@@ -36,6 +36,36 @@ navLinks.querySelectorAll("a").forEach((link) => link.addEventListener("click", 
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
 window.matchMedia("(min-width: 901px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
 
+// ---------- Highlight the menu link for the section on screen ----------
+const sectionLinks = [...navLinks.querySelectorAll('a[href^="#"]:not(.btn)')];
+const linkFor = new Map(
+  sectionLinks.map((a) => [document.querySelector(a.getAttribute("href")), a]).filter(([s]) => s)
+);
+
+function setActive(link) {
+  sectionLinks.forEach((a) => {
+    a.classList.toggle("active", a === link);
+    if (a === link) a.setAttribute("aria-current", "true");
+    else a.removeAttribute("aria-current");
+  });
+}
+
+// A section counts as "current" when it crosses the middle of the screen.
+const spy = new IntersectionObserver(
+  (entries) => entries.forEach((e) => { if (e.isIntersecting) setActive(linkFor.get(e.target)); }),
+  { rootMargin: "-45% 0px -54% 0px" }
+);
+linkFor.forEach((_, section) => spy.observe(section));
+
+// Back at the top (hero): nothing selected.
+const hero = document.getElementById("home");
+if (hero) {
+  new IntersectionObserver(
+    ([e]) => { if (e.isIntersecting) setActive(null); },
+    { rootMargin: "-45% 0px -54% 0px" }
+  ).observe(hero);
+}
+
 // ---------- Class schedule ----------
 // Edit this to match your real timetable.
 const schedule = {

@@ -103,7 +103,8 @@ h3 { font-size: 1.6rem; margin-bottom: .5rem; }
   transform: scaleX(0); transform-origin: left; transition: transform .25s ease;
 }
 .nav-links a:not(.btn):hover { color: var(--red); }
-.nav-links a:not(.btn):hover::after { transform: scaleX(1); }
+.nav-links a:not(.btn):hover::after,
+.nav-links a.active:not(.btn)::after { transform: scaleX(1); }
 
 .nav-toggle { display: none; background: none; border: 0; cursor: pointer; padding: .5rem; }
 .nav-toggle span { display: block; width: 26px; height: 2px; background: var(--light); margin: 6px 0; transition: .3s; }
@@ -445,6 +446,7 @@ h3 { font-size: 1.6rem; margin-bottom: .5rem; }
   }
   .nav-links a:not(.btn):hover { color: var(--red); }
   .nav-links a:not(.btn)::after { display: none; }
+  .nav-links a.active:not(.btn) { color: var(--red); }
   .nav-links .btn { margin-top: 2.5rem; padding: 1.1rem; font-size: .8rem; }
   .nav-links.open a { animation: menuIn .45s ease both; }
   .nav-links.open a:nth-child(2) { animation-delay: .04s; }
