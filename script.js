@@ -72,7 +72,7 @@ const schedule = {
   mon: [
     { time: "6:00 AM", name: "Strength Foundations", coach: "Coach A" },
     { time: "12:00 PM", name: "Lunch HIIT", coach: "Coach B" },
-    { time: "6:30 PM", name: "Boxing", coach: "Coach C" },
+    { time: "6:30 PM", name: "Class Name", coach: "Coach C" },
   ],
   tue: [
     { time: "6:00 AM", name: "HIIT Burn", coach: "Coach B" },
@@ -82,7 +82,7 @@ const schedule = {
   wed: [
     { time: "6:00 AM", name: "Strength Foundations", coach: "Coach A" },
     { time: "12:00 PM", name: "Lunch HIIT", coach: "Coach B" },
-    { time: "6:30 PM", name: "Boxing", coach: "Coach C" },
+    { time: "6:30 PM", name: "Class Name", coach: "Coach C" },
   ],
   thu: [
     { time: "6:00 AM", name: "Conditioning", coach: "Coach B" },
@@ -91,7 +91,7 @@ const schedule = {
   ],
   fri: [
     { time: "6:00 AM", name: "Full Body Strength", coach: "Coach A" },
-    { time: "5:30 PM", name: "Fight Night Boxing", coach: "Coach C" },
+    { time: "5:30 PM", name: "Class Name", coach: "Coach C" },
   ],
   sat: [
     { time: "9:00 AM", name: "Team WOD", coach: "Coach B" },
