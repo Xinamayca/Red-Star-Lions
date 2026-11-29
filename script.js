@@ -22,19 +22,19 @@ onScroll();
 const navToggle = document.getElementById("navToggle");
 const navLinks = document.getElementById("navLinks");
 
-navToggle.addEventListener("click", () => {
-  const open = navLinks.classList.toggle("open");
+function setMenu(open) {
+  navLinks.classList.toggle("open", open);
   navToggle.classList.toggle("open", open);
+  header.classList.toggle("menu-open", open);
+  document.body.classList.toggle("no-scroll", open);
   navToggle.setAttribute("aria-expanded", open);
-});
+  navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+}
 
-navLinks.querySelectorAll("a").forEach((link) =>
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    navToggle.classList.remove("open");
-    navToggle.setAttribute("aria-expanded", "false");
-  })
-);
+navToggle.addEventListener("click", () => setMenu(!navLinks.classList.contains("open")));
+navLinks.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setMenu(false)));
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+window.matchMedia("(min-width: 901px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
 
 // ---------- Class schedule ----------
 // Edit this to match your real timetable.
