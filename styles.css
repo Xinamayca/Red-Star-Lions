@@ -349,6 +349,14 @@ h3 { font-size: .92rem; line-height: 1.4; margin-bottom: .6rem; }
 .trainer-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform .5s ease; }
 .trainer:hover .trainer-photo { border-color: var(--red); }
 .trainer:hover .trainer-photo img { transform: scale(1.04); }
+/* Label on AI-generated placeholder photos */
+.trainer-photo.ai { position: relative; }
+.ai-tag {
+  position: absolute; top: .8rem; left: .8rem;
+  padding: .3rem .7rem; border-radius: 999px;
+  background: rgba(0,0,0,.65); color: var(--light);
+  font-size: .62rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+}
 .trainer h3 { font-size: 1.1rem; margin-bottom: .4rem; }
 .trainer p { font-size: .8rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--red); }
 
