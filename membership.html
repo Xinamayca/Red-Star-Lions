@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership | Red Star Lions</title>
+  <meta name="description" content="Membership plans and prices at Red Star Lions, Oranjestad, Aruba." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="images/lion-circle.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV (same on every page) ============ -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="index.html" class="logo"><img src="images/logo-rsl-white.png" alt="Red Star Lions" /></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="drop-in.html">Drop-In</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="classes.html">Classes</a>
+        <a href="membership.html" class="active" aria-current="page">Membership</a>
+        <a href="events.html">Events</a>
+        <a href="membership.html" class="btn btn-primary btn-sm">Join Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Membership</h1>
+        <p class="page-intro">Pick the plan that fits your week. Pay online with Sentoo or at the front desk.</p>
+
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section section-light" id="pricing">
+      <div class="container">
+        <!-- Plan IDs (data-membership) MUST match rsl-payments/lib/memberships.js.
+             The server decides the real price; the prices shown here are display only. -->
+        <div class="pricing">
+          <article class="plan">
+            <div class="plan-photo"><img src="images/plans/cable.jpg" alt="" /></div>
+            <div class="plan-body">
+              <p class="plan-type">4x per Month</p>
+              <p class="price">AWG 120</p>
+              <p class="price-unit">Per month</p>
+              <p class="plan-note">Four sessions a month. A great way to get started or fit training into a busy schedule.</p>
+              <button type="button" class="btn btn-outline" data-membership="monthly-4x">Pay Now</button>
+            </div>
+          </article>
+          <article class="plan">
+            <div class="plan-photo"><img src="images/membership.jpg" alt="" /></div>
+            <div class="plan-body">
+              <p class="plan-type">8x per Month</p>
+              <p class="price">AWG 150</p>
+              <p class="price-unit">Per month</p>
+              <p class="plan-note">Eight sessions a month, about twice a week. A steady routine that keeps you moving.</p>
+              <button type="button" class="btn btn-outline" data-membership="monthly-8x">Pay Now</button>
+            </div>
+          </article>
+          <article class="plan">
+            <div class="plan-photo"><img src="images/plans/team.jpg" alt="" /></div>
+            <div class="plan-body">
+              <p class="plan-type">12x per Month</p>
+              <p class="price">AWG 175</p>
+              <p class="price-unit">Per month</p>
+              <p class="plan-note">Twelve sessions a month, about three times a week, for consistent progress.</p>
+              <button type="button" class="btn btn-outline" data-membership="monthly-12x">Pay Now</button>
+            </div>
+          </article>
+          <article class="plan featured" data-badge="Most Popular">
+            <div class="plan-photo"><img src="images/plans/rope.jpg" alt="" /></div>
+            <div class="plan-body">
+              <p class="plan-type">Unlimited</p>
+              <p class="price">AWG 225</p>
+              <p class="price-unit">Per month</p>
+              <p class="plan-note">Train as often as you like, every day we're open.</p>
+              <button type="button" class="btn btn-primary" data-membership="monthly-unlimited">Pay Now</button>
+            </div>
+          </article>
+          <article class="plan plan-wide">
+            <div class="plan-photo"><img src="images/dropin/pass-2.jpg" alt="" /></div>
+            <div class="plan-body">
+              <p class="plan-type">Day Pass</p>
+              <p class="price">AWG 35</p>
+              <p class="price-unit">Single day</p>
+              <p class="plan-note">One day of training. Perfect for visitors or trying us out. No commitment.</p>
+              <button type="button" class="btn btn-outline" data-membership="day-pass">Pay Now</button>
+            </div>
+          </article>
+        </div>
+        <div class="notice"><span class="star" aria-hidden="true"></span><p>
+          Pay online securely with <strong>Sentoo</strong>, or pay at the front desk. Questions about memberships?
+          <a href="index.html#contact">Get in touch</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><span class="star" aria-hidden="true"></span><span><span class="red">RED STAR</span> LIONS &nbsp;·&nbsp; &copy; <span id="year"></span></span></p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PAYMENT MODAL ============ -->
+  <dialog class="pay-modal" id="payModal" aria-labelledby="payTitle">
+    <form class="pay-form" id="payForm" method="dialog">
+      <button type="button" class="pay-close" id="payClose" aria-label="Close">&times;</button>
+      <h2 id="payTitle">Pay your membership</h2>
+      <label>
+        Full name
+        <input type="text" name="name" autocomplete="name" required />
+      </label>
+      <label>
+        Email (same as ZenPlanner)
+        <input type="email" name="email" autocomplete="email" required />
+      </label>
+      <label>
+        Membership
+        <select name="membershipId" id="payPlan" required>
+          <option value="monthly-4x">4x per month — 120,- AWG</option>
+          <option value="monthly-8x">8x per month — 150,- AWG</option>
+          <option value="monthly-12x">12x per month — 175,- AWG</option>
+          <option value="monthly-unlimited">Unlimited — 225,- AWG</option>
+          <option value="day-pass">Day Pass — 35,- AWG</option>
+        </select>
+      </label>
+      <button type="submit" class="btn btn-primary" id="paySubmit">Pay with Sentoo</button>
+      <p class="form-status err" id="payStatus" role="status"></p>
+      <p class="pay-note">You'll be sent to Sentoo's secure page to complete payment.</p>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -67,35 +67,28 @@ if (hero) {
 }
 
 // ---------- Class schedule ----------
-// Edit this to match your real timetable.
+// From the gym's AM Club / PM Club / Specialty Class flyers.
+const weekday = [
+  { time: "5:00 – 6:00 AM", name: "CrossFit All Levels", tag: "AM Club" },
+  { time: "6:00 – 7:00 AM", name: "CrossFit All Levels", tag: "AM Club" },
+  { time: "8:00 – 9:00 AM", name: "CrossFit All Levels", tag: "AM Club" },
+  { time: "9:00 – 10:00 AM", name: "CrossFit All Levels", tag: "AM Club" },
+  { time: "4:30 – 5:30 PM", name: "CrossFit All Levels", tag: "PM Club" },
+  { time: "5:30 – 6:30 PM", name: "CrossFit All Levels", tag: "PM Club" },
+  { time: "6:30 – 7:30 PM", name: "CrossFit All Levels", tag: "PM Club" },
+  { time: "7:30 – 8:30 PM", name: "CrossFit All Levels", tag: "PM Club" },
+];
 const schedule = {
-  mon: [
-    { time: "6:00 AM", name: "Strength Foundations", coach: "Coach A" },
-    { time: "12:00 PM", name: "Lunch HIIT", coach: "Coach B" },
-    { time: "6:30 PM", name: "Class Name", coach: "Coach C" },
-  ],
-  tue: [
-    { time: "6:00 AM", name: "HIIT Burn", coach: "Coach B" },
-    { time: "5:30 PM", name: "Powerlifting", coach: "Coach A" },
-    { time: "7:00 PM", name: "Mobility Flow", coach: "Coach D" },
-  ],
-  wed: [
-    { time: "6:00 AM", name: "Strength Foundations", coach: "Coach A" },
-    { time: "12:00 PM", name: "Lunch HIIT", coach: "Coach B" },
-    { time: "6:30 PM", name: "Class Name", coach: "Coach C" },
-  ],
-  thu: [
-    { time: "6:00 AM", name: "Conditioning", coach: "Coach B" },
-    { time: "5:30 PM", name: "Olympic Lifting", coach: "Coach A" },
-    { time: "7:00 PM", name: "Mobility Flow", coach: "Coach D" },
-  ],
-  fri: [
-    { time: "6:00 AM", name: "Full Body Strength", coach: "Coach A" },
-    { time: "5:30 PM", name: "Class Name", coach: "Coach C" },
-  ],
+  mon: weekday, tue: weekday, wed: weekday, thu: weekday, fri: weekday,
   sat: [
-    { time: "9:00 AM", name: "Team WOD", coach: "Coach B" },
-    { time: "10:30 AM", name: "Recovery & Stretch", coach: "Coach D" },
+    { time: "8:00 – 9:00 AM", name: "CrossFit All Levels", tag: "Specialty Class" },
+    { time: "9:00 – 10:00 AM", name: "Weightlifting", tag: "Specialty Class" },
+    { time: "10:00 – 11:00 AM", name: "Gymnastics", tag: "Specialty Class" },
+    { time: "11:00 – 12:00 PM", name: "Open Gym", tag: "Specialty Class" },
+  ],
+  sun: [
+    { time: "8:00 – 9:00 AM", name: "Mobility", tag: "Specialty Class" },
+    { time: "9:00 – 10:00 AM", name: "Open Gym", tag: "Specialty Class" },
   ],
 };
 
@@ -110,7 +103,7 @@ function renderSchedule(day) {
       <div class="class-row">
         <time>${c.time}</time>
         <strong>${c.name}</strong>
-        <span class="coach">${c.coach}</span>
+        <span class="coach">${c.tag}</span>
       </div>`
     )
     .join("");
@@ -124,7 +117,20 @@ tabs.forEach((tab) =>
   })
 );
 
-renderSchedule("mon");
+// Open on today's tab.
+const today = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"][new Date().getDay()];
+document.querySelector(`.tab[data-day="${today}"]`)?.click();
+
+// ---------- Trainer flip cards (click / tap / Enter) ----------
+document.querySelectorAll(".trainer-flip").forEach((btn) => {
+  const card = btn.closest(".trainer");
+  const name = card.querySelector(".trainer-front h3").textContent;
+  btn.addEventListener("click", () => {
+    const flipped = card.classList.toggle("flipped");
+    btn.setAttribute("aria-expanded", flipped);
+    btn.setAttribute("aria-label", flipped ? `Show photo: ${name}` : `Show bio: ${name}`);
+  });
+});
 
 // ---------- Contact form (front-end only for now) ----------
 const form = document.getElementById("contactForm");
@@ -204,18 +210,3 @@ payForm?.addEventListener("submit", async (e) => {
   }
 });
 
-// ---------- Reveal on scroll ----------
-const revealEls = document.querySelectorAll(".section-head, .card, .plan, .trainer, .about-text, .about-stats, .hours-grid, .contact-info, .contact-form, .gallery-grid");
-revealEls.forEach((el) => el.classList.add("reveal"));
-
-const observer = new IntersectionObserver(
-  (entries) =>
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        observer.unobserve(entry.target);
-      }
-    }),
-  { threshold: 0.15 }
-);
-revealEls.forEach((el) => observer.observe(el));

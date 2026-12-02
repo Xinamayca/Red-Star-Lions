@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Red Star Lions | Train Hard. Live Strong.</title>
-  <meta name="description" content="Red Star Lions — strength training, conditioning, classes and personal coaching." />
+  <title>Red Star Lions | CrossFit &amp; Coaching in Oranjestad, Aruba</title>
+  <meta name="description" content="Red Star Lions in Oranjestad, Aruba: CrossFit classes, weightlifting, gymnastics, mobility and open gym. Locals and visitors welcome." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -13,23 +13,23 @@
 </head>
 <body>
 
-  <!-- ============ HEADER / NAV ============ -->
+  <!-- ============ HEADER / NAV (same on every page) ============ -->
   <header class="header" id="header">
     <div class="container nav">
-      <a href="#home" class="logo"><img src="images/logo-rsl-white.png" alt="Red Star Lions" /></a>
+      <a href="index.html" class="logo"><img src="images/logo-rsl-white.png" alt="Red Star Lions" /></a>
 
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#programs">Programs</a>
-        <a href="#schedule">Schedule</a>
-        <a href="#pricing">Membership</a>
-        <a href="#trainers">Trainers</a>
-        <a href="#contact">Contact</a>
-        <a href="#pricing" class="btn btn-primary btn-sm">Join Now</a>
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="drop-in.html">Drop-In</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="classes.html">Classes</a>
+        <a href="membership.html">Membership</a>
+        <a href="events.html">Events</a>
+        <a href="membership.html" class="btn btn-primary btn-sm">Join Now</a>
       </nav>
     </div>
   </header>
@@ -47,18 +47,16 @@
         </div>
         <p class="tagline"><span>Elite Coaching</span><span class="star" aria-hidden="true"></span><span>Powerful Community</span><span class="star" aria-hidden="true"></span><span>Real Results</span></p>
         <div class="hero-cta">
-          <a href="#pricing" class="btn btn-primary">View Membership</a>
-          <a href="#schedule" class="btn btn-outline">Class Schedule</a>
+          <a href="membership.html" class="btn btn-primary">Join Now</a>
+          <a href="drop-in.html" class="btn btn-outline">Visiting? Drop In</a>
         </div>
       </div>
-      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span class="line"></span></a>
     </section>
 
     <!-- ============ ABOUT ============ -->
     <section class="section section-dark" id="about">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Who We Are</p>
           <h2>Welcome to<br />RSL Sports</h2>
         </div>
         <div class="about-body">
@@ -73,16 +71,15 @@
               <li>Free fitness assessment for new members</li>
               <li>Full free-weights floor, racks and platforms</li>
               <li>Cardio and conditioning zone</li>
-              <li>Clean locker rooms with showers</li>
             </ul>
           </div>
           <div class="about-stats">
             <div class="stat">
-              <div class="stat-number">500+</div>
+              <div class="stat-number">100+</div>
               <div class="stat-label">Members</div>
             </div>
             <div class="stat">
-              <div class="stat-number">12</div>
+              <div class="stat-number">6+</div>
               <div class="stat-label">Coaches</div>
             </div>
             <div class="stat">
@@ -94,133 +91,43 @@
       </div>
     </section>
 
-    <!-- ============ PROGRAMS ============ -->
-    <section class="section section-light" id="programs">
+    <!-- ============ EXPLORE (links to the other pages) ============ -->
+    <section class="section section-light" id="explore">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">What We Offer</p>
-          <h2>Programs</h2>
+          <h2>Explore RSL</h2>
         </div>
-        <div class="cards">
-          <article class="card">
+        <div class="explore-grid">
+          <a href="drop-in.html" class="explore-card featured">
             <span class="star card-star" aria-hidden="true"></span>
-            <h3>Strength Training</h3>
-            <p>Build real strength with structured barbell and dumbbell programming.</p>
-          </article>
-          <article class="card">
+            <h3>Drop-In</h3>
+            <p>Visiting Aruba? Keep your training going and join a class for the day. All levels welcome.</p>
+            <span class="explore-link">Drop in &rarr;</span>
+          </a>
+          <a href="schedule.html" class="explore-card">
             <span class="star card-star" aria-hidden="true"></span>
-            <h3>HIIT &amp; Conditioning</h3>
-            <p>High-intensity group sessions to boost endurance and burn fat.</p>
-          </article>
-          <article class="card">
+            <h3>Schedule</h3>
+            <p>Classes every weekday morning and evening, plus specialty classes on the weekend.</p>
+            <span class="explore-link">See the schedule &rarr;</span>
+          </a>
+          <a href="classes.html" class="explore-card">
             <span class="star card-star" aria-hidden="true"></span>
-            <!-- Placeholder: replace with a real program -->
-            <h3>Program Name</h3>
-            <p>Short description of this program goes here.</p>
-          </article>
-          <article class="card">
+            <h3>Classes</h3>
+            <p>CrossFit, weightlifting, gymnastics, mobility and open gym.</p>
+            <span class="explore-link">View classes &rarr;</span>
+          </a>
+          <a href="membership.html" class="explore-card">
             <span class="star card-star" aria-hidden="true"></span>
-            <h3>Mobility &amp; Recovery</h3>
-            <p>Stretching and mobility work to move better and stay injury-free.</p>
-          </article>
-          <article class="card">
+            <h3>Membership</h3>
+            <p>Plans from 4 sessions a month to unlimited. Pay online or at the front desk.</p>
+            <span class="explore-link">See prices &rarr;</span>
+          </a>
+          <a href="events.html" class="explore-card">
             <span class="star card-star" aria-hidden="true"></span>
-            <h3>Personal Training</h3>
-            <p>One-on-one coaching with a plan built entirely around your goals.</p>
-          </article>
-          <article class="card">
-            <span class="star card-star" aria-hidden="true"></span>
-            <h3>Nutrition Coaching</h3>
-            <p>Simple, sustainable guidance to fuel your training and results.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SCHEDULE ============ -->
-    <section class="section section-dark" id="schedule">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Class Times</p>
-          <h2>Weekly Schedule</h2>
-        </div>
-
-        <div class="tabs" role="tablist">
-          <button class="tab active" data-day="mon" role="tab">Mon</button>
-          <button class="tab" data-day="tue" role="tab">Tue</button>
-          <button class="tab" data-day="wed" role="tab">Wed</button>
-          <button class="tab" data-day="thu" role="tab">Thu</button>
-          <button class="tab" data-day="fri" role="tab">Fri</button>
-          <button class="tab" data-day="sat" role="tab">Sat</button>
-        </div>
-
-        <div class="schedule" id="scheduleList">
-          <!-- Filled by script.js -->
-        </div>
-
-        <h3 class="sub-head">Opening Hours</h3>
-        <!-- Placeholder hours: replace with the gym's real hours -->
-        <div class="hours-grid">
-          <div class="hours-day"><div class="day-name">Monday</div><div class="day-hours">5:00<br />23:00</div></div>
-          <div class="hours-day"><div class="day-name">Tuesday</div><div class="day-hours">5:00<br />23:00</div></div>
-          <div class="hours-day"><div class="day-name">Wednesday</div><div class="day-hours">5:00<br />23:00</div></div>
-          <div class="hours-day"><div class="day-name">Thursday</div><div class="day-hours">5:00<br />23:00</div></div>
-          <div class="hours-day"><div class="day-name">Friday</div><div class="day-hours">5:00<br />23:00</div></div>
-          <div class="hours-day"><div class="day-name">Saturday</div><div class="day-hours">7:00<br />20:00</div></div>
-          <div class="hours-day"><div class="day-name">Sunday</div><span class="day-closed">Closed</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PRICING ============ -->
-    <section class="section section-light" id="pricing">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Membership</p>
-          <h2>Pricing</h2>
-        </div>
-        <!-- Plan IDs (data-membership) MUST match rsl-payments/lib/memberships.js.
-             The server decides the real price; the prices shown here are display only. -->
-        <div class="pricing">
-          <article class="plan">
-            <p class="plan-type">4x per Month</p>
-            <p class="price">AWG 120</p>
-            <p class="price-unit">Per month</p>
-            <p class="plan-note">Four sessions a month. A great way to get started or fit training into a busy schedule.</p>
-            <button type="button" class="btn btn-outline" data-membership="monthly-4x">Pay Now</button>
-          </article>
-          <article class="plan">
-            <p class="plan-type">8x per Month</p>
-            <p class="price">AWG 150</p>
-            <p class="price-unit">Per month</p>
-            <p class="plan-note">Eight sessions a month, about twice a week. A steady routine that keeps you moving.</p>
-            <button type="button" class="btn btn-outline" data-membership="monthly-8x">Pay Now</button>
-          </article>
-          <article class="plan">
-            <p class="plan-type">12x per Month</p>
-            <p class="price">AWG 175</p>
-            <p class="price-unit">Per month</p>
-            <p class="plan-note">Twelve sessions a month, about three times a week, for consistent progress.</p>
-            <button type="button" class="btn btn-outline" data-membership="monthly-12x">Pay Now</button>
-          </article>
-          <article class="plan featured" data-badge="Most Popular">
-            <p class="plan-type">Unlimited</p>
-            <p class="price">AWG 225</p>
-            <p class="price-unit">Per month</p>
-            <p class="plan-note">Train as often as you like, every day we're open.</p>
-            <button type="button" class="btn btn-primary" data-membership="monthly-unlimited">Pay Now</button>
-          </article>
-          <article class="plan">
-            <p class="plan-type">Day Pass</p>
-            <p class="price">AWG 35</p>
-            <p class="price-unit">Single day</p>
-            <p class="plan-note">One day of training. Perfect for visitors or trying us out. No commitment.</p>
-            <button type="button" class="btn btn-outline" data-membership="day-pass">Pay Now</button>
-          </article>
-        </div>
-        <div class="notice"><span class="star" aria-hidden="true"></span><p>
-          Pay online securely with <strong>Sentoo</strong>, or pay at the front desk. Questions about memberships?
-          <a href="#contact">Get in touch</a>.</p>
+            <h3>Events</h3>
+            <p>Competitions, community workouts and photos from past events.</p>
+            <span class="explore-link">View events &rarr;</span>
+          </a>
         </div>
       </div>
     </section>
@@ -229,29 +136,105 @@
     <section class="section section-dark" id="trainers">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Meet The Team</p>
-          <h2>Our Trainers</h2>
+          <h2>Our Coaches</h2>
+          <p class="section-intro">Experienced coaches, ready to help you reach your goals. Flip a card to meet them.</p>
         </div>
         <div class="trainers">
           <article class="trainer">
-            <div class="trainer-photo ai"><img src="images/coaches/coach-1.jpg" alt="AI-generated example photo" /><span class="ai-tag">AI example</span></div>
-            <h3>Trainer Name</h3>
-            <p>Head Strength Coach</p>
+            <button type="button" class="trainer-flip" aria-expanded="false" aria-label="Show bio: Coach Name, Head Strength Coach"></button>
+            <div class="trainer-inner">
+              <div class="trainer-front">
+                <img src="images/coaches/coach-1.jpg" alt="AI-generated example photo" />
+                <span class="flip-icon" aria-hidden="true"><span class="flip-label">Flip</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></span>
+                <div class="trainer-info">
+                  <h3>Coach Name</h3>
+                  <p>Head Strength Coach</p>
+                </div>
+              </div>
+              <div class="trainer-back">
+                <h3>Coach Name</h3>
+                <p class="trainer-bio">A short intro about the coach: what they do in their free time and what they love about helping members train.</p>
+                <dl>
+                  <div><dt>Hobby / Work</dt><dd>To be added</dd></div>
+                  <div><dt>Fav movements to teach</dt><dd>To be added</dd></div>
+                  <div><dt>Fav food</dt><dd>To be added</dd></div>
+                  <div><dt>Fav music</dt><dd>To be added</dd></div>
+                </dl>
+                <span class="flip-hint" aria-hidden="true">&#8634; Back</span>
+              </div>
+            </div>
           </article>
           <article class="trainer">
-            <div class="trainer-photo ai"><img src="images/coaches/coach-2.jpg" alt="AI-generated example photo" /><span class="ai-tag">AI example</span></div>
-            <h3>Trainer Name</h3>
-            <p>HIIT &amp; Conditioning</p>
+            <button type="button" class="trainer-flip" aria-expanded="false" aria-label="Show bio: Coach Name, HIIT &amp; Conditioning"></button>
+            <div class="trainer-inner">
+              <div class="trainer-front">
+                <img src="images/coaches/coach-2.jpg" alt="AI-generated example photo" />
+                <span class="flip-icon" aria-hidden="true"><span class="flip-label">Flip</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></span>
+                <div class="trainer-info">
+                  <h3>Coach Name</h3>
+                  <p>HIIT &amp; Conditioning</p>
+                </div>
+              </div>
+              <div class="trainer-back">
+                <h3>Coach Name</h3>
+                <p class="trainer-bio">A short intro about the coach: what they do in their free time and what they love about helping members train.</p>
+                <dl>
+                  <div><dt>Hobby / Work</dt><dd>To be added</dd></div>
+                  <div><dt>Fav movements to teach</dt><dd>To be added</dd></div>
+                  <div><dt>Fav food</dt><dd>To be added</dd></div>
+                  <div><dt>Fav music</dt><dd>To be added</dd></div>
+                </dl>
+                <span class="flip-hint" aria-hidden="true">&#8634; Back</span>
+              </div>
+            </div>
           </article>
           <article class="trainer">
-            <div class="trainer-photo ai"><img src="images/coaches/coach-3.jpg" alt="AI-generated example photo" /><span class="ai-tag">AI example</span></div>
-            <h3>Trainer Name</h3>
-            <p>Coach Specialty</p>
+            <button type="button" class="trainer-flip" aria-expanded="false" aria-label="Show bio: Coach Name, Coach Specialty"></button>
+            <div class="trainer-inner">
+              <div class="trainer-front">
+                <img src="images/coaches/coach-3.jpg" alt="AI-generated example photo" />
+                <span class="flip-icon" aria-hidden="true"><span class="flip-label">Flip</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></span>
+                <div class="trainer-info">
+                  <h3>Coach Name</h3>
+                  <p>Coach Specialty</p>
+                </div>
+              </div>
+              <div class="trainer-back">
+                <h3>Coach Name</h3>
+                <p class="trainer-bio">A short intro about the coach: what they do in their free time and what they love about helping members train.</p>
+                <dl>
+                  <div><dt>Hobby / Work</dt><dd>To be added</dd></div>
+                  <div><dt>Fav movements to teach</dt><dd>To be added</dd></div>
+                  <div><dt>Fav food</dt><dd>To be added</dd></div>
+                  <div><dt>Fav music</dt><dd>To be added</dd></div>
+                </dl>
+                <span class="flip-hint" aria-hidden="true">&#8634; Back</span>
+              </div>
+            </div>
           </article>
           <article class="trainer">
-            <div class="trainer-photo ai"><img src="images/coaches/coach-4.jpg" alt="AI-generated example photo" /><span class="ai-tag">AI example</span></div>
-            <h3>Trainer Name</h3>
-            <p>Mobility &amp; Nutrition</p>
+            <button type="button" class="trainer-flip" aria-expanded="false" aria-label="Show bio: Coach Name, Mobility &amp; Nutrition"></button>
+            <div class="trainer-inner">
+              <div class="trainer-front">
+                <img src="images/coaches/coach-4.jpg" alt="AI-generated example photo" />
+                <span class="flip-icon" aria-hidden="true"><span class="flip-label">Flip</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></span>
+                <div class="trainer-info">
+                  <h3>Coach Name</h3>
+                  <p>Mobility &amp; Nutrition</p>
+                </div>
+              </div>
+              <div class="trainer-back">
+                <h3>Coach Name</h3>
+                <p class="trainer-bio">A short intro about the coach: what they do in their free time and what they love about helping members train.</p>
+                <dl>
+                  <div><dt>Hobby / Work</dt><dd>To be added</dd></div>
+                  <div><dt>Fav movements to teach</dt><dd>To be added</dd></div>
+                  <div><dt>Fav food</dt><dd>To be added</dd></div>
+                  <div><dt>Fav music</dt><dd>To be added</dd></div>
+                </dl>
+                <span class="flip-hint" aria-hidden="true">&#8634; Back</span>
+              </div>
+            </div>
           </article>
         </div>
       </div>
@@ -269,7 +252,6 @@
     <section class="section" id="contact">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Find Us</p>
           <h2>Contact &amp; Location</h2>
         </div>
         <div class="contact">
@@ -288,7 +270,7 @@
             </div>
             <div class="contact-item">
               <span class="contact-label">Hours</span>
-              <span class="contact-value">Mon–Fri: 5:00 – 23:00<br />Saturday: 7:00 – 20:00<br />Sunday: Closed</span>
+              <span class="contact-value">Mon–Fri: 5:00 – 10:00 AM &amp; 4:30 – 8:30 PM<br />Saturday: 8:00 AM – 12:00 PM<br />Sunday: 8:00 – 10:00 AM</span>
             </div>
             <!-- Directions link to the gym's address -->
             <a href="https://www.google.com/maps/search/?api=1&query=Gutenbergstraat+4,+Oranjestad,+Aruba" target="_blank" rel="noopener" class="btn btn-primary">Get Directions</a>
@@ -347,36 +329,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- ============ PAYMENT MODAL ============ -->
-  <dialog class="pay-modal" id="payModal" aria-labelledby="payTitle">
-    <form class="pay-form" id="payForm" method="dialog">
-      <button type="button" class="pay-close" id="payClose" aria-label="Close">&times;</button>
-      <p class="eyebrow">Membership</p>
-      <h2 id="payTitle">Pay your membership</h2>
-      <label>
-        Full name
-        <input type="text" name="name" autocomplete="name" required />
-      </label>
-      <label>
-        Email (same as ZenPlanner)
-        <input type="email" name="email" autocomplete="email" required />
-      </label>
-      <label>
-        Membership
-        <select name="membershipId" id="payPlan" required>
-          <option value="monthly-4x">4x per month — 120,- AWG</option>
-          <option value="monthly-8x">8x per month — 150,- AWG</option>
-          <option value="monthly-12x">12x per month — 175,- AWG</option>
-          <option value="monthly-unlimited">Unlimited — 225,- AWG</option>
-          <option value="day-pass">Day Pass — 35,- AWG</option>
-        </select>
-      </label>
-      <button type="submit" class="btn btn-primary" id="paySubmit">Pay with Sentoo</button>
-      <p class="form-status err" id="payStatus" role="status"></p>
-      <p class="pay-note">You'll be sent to Sentoo's secure page to complete payment.</p>
-    </form>
-  </dialog>
 
   <script src="script.js"></script>
 </body>

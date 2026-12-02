@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drop-In | Red Star Lions, Aruba</title>
+  <meta name="description" content="Visiting Aruba? Drop in at Red Star Lions in Oranjestad. Day Pass AWG 35, all levels welcome." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="images/lion-circle.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV (same on every page) ============ -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="index.html" class="logo"><img src="images/logo-rsl-white.png" alt="Red Star Lions" /></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="drop-in.html" class="active" aria-current="page">Drop-In</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="classes.html">Classes</a>
+        <a href="membership.html">Membership</a>
+        <a href="events.html">Events</a>
+        <a href="membership.html" class="btn btn-primary btn-sm">Join Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Only in Aruba for a few days?</h1>
+        <p class="di-sub">We got you.</p>
+        <p class="page-intro">Train in the heart of Oranjestad. Coached classes for every level, every day of the week. Drop in for a day, a week, or your whole stay.</p>
+      </div>
+    </section>
+
+    <!-- ============ DROP-IN PASSES (same card style as Membership) ============ -->
+    <!-- PLACEHOLDER: Week (AWG 110) and 2 Week (AWG 175) prices are made up. Confirm with the gym, then add
+         week-pass and two-week-pass to rsl-payments/lib/memberships.js. -->
+    <section class="section section-light" id="passes">
+      <div class="container">
+        <div class="pricing pricing-3">
+          <article class="plan featured">
+            <div class="plan-photo"><img src="images/dropin/pass-1.jpg" alt="" /></div>
+            <div class="plan-body">
+              <p class="plan-type">Day Pass</p>
+              <p class="price">AWG 35</p>
+              <p class="plan-note">One day of training. Join any class on the schedule. No commitment.</p>
+              <button type="button" class="btn btn-primary" data-membership="day-pass">Pay Now</button>
+            </div>
+          </article>
+          <article class="plan">
+            <div class="plan-photo"><img src="images/dropin/pass-2.jpg" alt="" /></div>
+            <div class="plan-body">
+              <p class="plan-type">Week Pass</p>
+              <p class="price">AWG 110</p>
+              <p class="plan-note">Train every day for a week. Made for a short vacation.</p>
+              <button type="button" class="btn btn-outline" data-membership="week-pass">Pay Now</button>
+            </div>
+          </article>
+          <article class="plan">
+            <div class="plan-photo"><img src="images/dropin/pass-3.jpg" alt="" /></div>
+            <div class="plan-body">
+              <p class="plan-type">2 Week Pass</p>
+              <p class="price">AWG 175</p>
+              <p class="plan-note">Two full weeks of classes. Keep your routine for your whole stay.</p>
+              <button type="button" class="btn btn-outline" data-membership="two-week-pass">Pay Now</button>
+            </div>
+          </article>
+        </div>
+        <div class="notice"><span class="star" aria-hidden="true"></span><p>
+          Gutenbergstraat 4, Oranjestad &nbsp;·&nbsp;
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Gutenbergstraat+4,+Oranjestad,+Aruba" target="_blank" rel="noopener">Get directions</a>
+          &nbsp;·&nbsp; <a href="schedule.html">See class times</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><span class="star" aria-hidden="true"></span><span><span class="red">RED STAR</span> LIONS &nbsp;·&nbsp; &copy; <span id="year"></span></span></p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PAYMENT MODAL ============ -->
+  <dialog class="pay-modal" id="payModal" aria-labelledby="payTitle">
+    <form class="pay-form" id="payForm" method="dialog">
+      <button type="button" class="pay-close" id="payClose" aria-label="Close">&times;</button>
+      <h2 id="payTitle">Pay your membership</h2>
+      <label>
+        Full name
+        <input type="text" name="name" autocomplete="name" required />
+      </label>
+      <label>
+        Email (same as ZenPlanner)
+        <input type="email" name="email" autocomplete="email" required />
+      </label>
+      <label>
+        Membership
+        <select name="membershipId" id="payPlan" required>
+          <option value="monthly-4x">4x per month — 120,- AWG</option>
+          <option value="monthly-8x">8x per month — 150,- AWG</option>
+          <option value="monthly-12x">12x per month — 175,- AWG</option>
+          <option value="monthly-unlimited">Unlimited — 225,- AWG</option>
+          <option value="day-pass">Day Pass — 35,- AWG</option>
+        </select>
+      </label>
+      <button type="submit" class="btn btn-primary" id="paySubmit">Pay with Sentoo</button>
+      <p class="form-status err" id="payStatus" role="status"></p>
+      <p class="pay-note">You'll be sent to Sentoo's secure page to complete payment.</p>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
