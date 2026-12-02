@@ -855,3 +855,15 @@ h3 { font-size: .92rem; line-height: 1.4; margin-bottom: .6rem; }
 @media (max-width: 900px) { .pricing.pricing-3 { grid-template-columns: 1fr; max-width: 460px; } }
 /* No badge shape when a featured card has no badge text */
 .plan.featured:not([data-badge])::before { display: none; }
+/* Flip cards on phones (iOS Safari can ignore backface-visibility and show the back mirrored):
+   hide whichever side is facing away, switching halfway through the turn. */
+.trainer-inner { -webkit-transform-style: preserve-3d; }
+.trainer-front { transform: rotateY(0deg) translateZ(1px); }
+.trainer-back  { transform: rotateY(180deg) translateZ(1px); }
+.trainer-front, .trainer-back { transition: visibility 0s .35s; }
+.trainer-back { visibility: hidden; }
+.trainer.flipped .trainer-back { visibility: visible; }
+.trainer.flipped .trainer-front { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .trainer-front, .trainer-back { transition: none; }
+}
