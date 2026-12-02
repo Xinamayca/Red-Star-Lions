@@ -885,3 +885,10 @@ h3 { font-size: .92rem; line-height: 1.4; margin-bottom: .6rem; }
 @media (max-width: 600px) { .section-dark .sched-card .class-row { grid-template-columns: 1fr; } }
 /* Schedule page: less space between the header and the day tabs */
 .page-hero + #schedule { padding-top: 3rem; padding-bottom: 4.5rem; }
+/* Classes page: photo cards like Membership, with the class day/time */
+.classes-grid { margin-bottom: 1.5rem; }
+.class-when { margin: .5rem 0 .9rem; color: var(--red); font-size: .72rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+.classes-grid .plan-note { margin-bottom: 0; }
+.classes-grid .plan-photo { aspect-ratio: 16 / 10; }
+.classes-grid .plan-type { margin-bottom: 0; }
+.classes-grid .class-when { margin: .45rem 0 .8rem; }
