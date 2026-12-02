@@ -95,15 +95,29 @@ const schedule = {
 const scheduleList = document.getElementById("scheduleList");
 const tabs = document.querySelectorAll(".tab[data-day]");
 
+// One card per group (AM Club, PM Club, Specialty Class), in the order they appear.
 function renderSchedule(day) {
   if (!scheduleList) return;
-  scheduleList.innerHTML = schedule[day]
+  const groups = [];
+  schedule[day].forEach((c) => {
+    let g = groups.find((x) => x.tag === c.tag);
+    if (!g) groups.push((g = { tag: c.tag, classes: [] }));
+    g.classes.push(c);
+  });
+  scheduleList.innerHTML = groups
     .map(
-      (c) => `
-      <div class="class-row">
-        <time>${c.time}</time>
-        <strong>${c.name}</strong>
-        <span class="coach">${c.tag}</span>
+      (g) => `
+      <div class="sched-card">
+        <h3>${g.tag === "Specialty Class" ? "Specialty Classes" : g.tag}</h3>
+        ${g.classes
+          .map(
+            (c) => `
+        <div class="class-row">
+          <time>${c.time}</time>
+          <strong>${c.name}</strong>
+        </div>`
+          )
+          .join("")}
       </div>`
     )
     .join("");

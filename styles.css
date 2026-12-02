@@ -867,3 +867,21 @@ h3 { font-size: .92rem; line-height: 1.4; margin-bottom: .6rem; }
 @media (prefers-reduced-motion: reduce) {
   .trainer-front, .trainer-back { transition: none; }
 }
+/* Schedule page: classes grouped in dark cards (AM Club / PM Club / Specialty) */
+#scheduleList { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
+.sched-card { background: #111; color: var(--light); border-radius: var(--radius); padding: 1.6rem 1.8rem .6rem; box-shadow: 0 14px 30px rgba(0, 0, 0, .12); }
+.sched-card h3 { position: relative; padding-left: .9em; font-size: 1.05rem; line-height: 1.2; margin-bottom: .6rem; }
+.sched-card h3::before { content: ""; position: absolute; left: 0; top: 50%; width: .32em; height: .85em; background: var(--red); transform: translateY(-50%) skewX(-18deg); }
+.section-light .sched-card .class-row { grid-template-columns: 190px 1fr; border-color: var(--line); }
+.sched-card .class-row:last-child { border-bottom: 0; }
+@media (max-width: 600px) {
+  #scheduleList { grid-template-columns: 1fr; }
+  .sched-card { padding: 1.3rem 1.3rem .4rem; }
+  .section-light .sched-card .class-row { grid-template-columns: 1fr; }
+}
+/* Schedule cards on the dark background */
+.section-dark .sched-card { background: rgba(255, 255, 255, .03); border: 1px solid var(--line); box-shadow: none; }
+.section-dark .sched-card .class-row { grid-template-columns: 190px 1fr; }
+@media (max-width: 600px) { .section-dark .sched-card .class-row { grid-template-columns: 1fr; } }
+/* Schedule page: less space between the header and the day tabs */
+.page-hero + #schedule { padding-top: 3rem; padding-bottom: 4.5rem; }
