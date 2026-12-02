@@ -7,7 +7,7 @@
   <meta name="description" content="Red Star Lions — strength training, conditioning, classes and personal coaching." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="images/lion-circle.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -45,7 +45,7 @@
         <div class="logo-block">
           <img src="images/logo-full-white.png" alt="Red Star Lions" class="hero-logo" />
         </div>
-        <p class="tagline">Strength · Conditioning · Community</p>
+        <p class="tagline"><span>Elite Coaching</span><span class="star" aria-hidden="true"></span><span>Powerful Community</span><span class="star" aria-hidden="true"></span><span>Real Results</span></p>
         <div class="hero-cta">
           <a href="#pricing" class="btn btn-primary">View Membership</a>
           <a href="#schedule" class="btn btn-outline">Class Schedule</a>
@@ -59,17 +59,16 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Who We Are</p>
-          <h2>Train Hard.<br />Live Strong.</h2>
-          <div class="divider"></div>
+          <h2>Welcome to<br />RSL Sports</h2>
         </div>
         <div class="about-body">
           <div class="about-text">
+            <p class="about-lead">Elite coaching. Powerful community. Real results.</p>
+            <p>Let us guide you to the best version of yourself.</p>
             <p>
-              Red Star Lions was founded on a simple idea: strength is for everyone. Whether you're
-              here to build muscle, lose weight, train for a sport, or just feel better,
+              Whether you're here to build muscle, lose weight, train for a sport, or just feel better,
               our coaches meet you where you are and help you get where you want to be.
             </p>
-            <p>All fitness levels. All backgrounds. One pride.</p>
             <ul class="checklist">
               <li>Free fitness assessment for new members</li>
               <li>Full free-weights floor, racks and platforms</li>
@@ -96,42 +95,41 @@
     </section>
 
     <!-- ============ PROGRAMS ============ -->
-    <section class="section" id="programs">
+    <section class="section section-light" id="programs">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">What We Offer</p>
           <h2>Programs</h2>
-          <div class="divider"></div>
         </div>
         <div class="cards">
           <article class="card">
-            <span class="card-num">01</span>
+            <span class="star card-star" aria-hidden="true"></span>
             <h3>Strength Training</h3>
             <p>Build real strength with structured barbell and dumbbell programming.</p>
           </article>
           <article class="card">
-            <span class="card-num">02</span>
+            <span class="star card-star" aria-hidden="true"></span>
             <h3>HIIT &amp; Conditioning</h3>
             <p>High-intensity group sessions to boost endurance and burn fat.</p>
           </article>
           <article class="card">
-            <span class="card-num">03</span>
+            <span class="star card-star" aria-hidden="true"></span>
             <!-- Placeholder: replace with a real program -->
             <h3>Program Name</h3>
             <p>Short description of this program goes here.</p>
           </article>
           <article class="card">
-            <span class="card-num">04</span>
+            <span class="star card-star" aria-hidden="true"></span>
             <h3>Mobility &amp; Recovery</h3>
             <p>Stretching and mobility work to move better and stay injury-free.</p>
           </article>
           <article class="card">
-            <span class="card-num">05</span>
+            <span class="star card-star" aria-hidden="true"></span>
             <h3>Personal Training</h3>
             <p>One-on-one coaching with a plan built entirely around your goals.</p>
           </article>
           <article class="card">
-            <span class="card-num">06</span>
+            <span class="star card-star" aria-hidden="true"></span>
             <h3>Nutrition Coaching</h3>
             <p>Simple, sustainable guidance to fuel your training and results.</p>
           </article>
@@ -145,7 +143,6 @@
         <div class="section-head">
           <p class="eyebrow">Class Times</p>
           <h2>Weekly Schedule</h2>
-          <div class="divider"></div>
         </div>
 
         <div class="tabs" role="tablist">
@@ -176,41 +173,54 @@
     </section>
 
     <!-- ============ PRICING ============ -->
-    <section class="section" id="pricing">
+    <section class="section section-light" id="pricing">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Membership</p>
           <h2>Pricing</h2>
-          <div class="divider"></div>
         </div>
         <!-- Plan IDs (data-membership) MUST match rsl-payments/lib/memberships.js.
              The server decides the real price; the prices shown here are display only. -->
         <div class="pricing">
           <article class="plan">
-            <p class="plan-type">Drop-In</p>
-            <p class="price">AWG 00</p>
-            <p class="price-unit">Single class</p>
-            <p class="plan-note">Come try us out. One group class plus gym floor access that day. No commitment.</p>
-            <button type="button" class="btn btn-outline" data-membership="drop-in">Pay Now</button>
+            <p class="plan-type">4x per Month</p>
+            <p class="price">AWG 120</p>
+            <p class="price-unit">Per month</p>
+            <p class="plan-note">Four sessions a month. A great way to get started or fit training into a busy schedule.</p>
+            <button type="button" class="btn btn-outline" data-membership="monthly-4x">Pay Now</button>
+          </article>
+          <article class="plan">
+            <p class="plan-type">8x per Month</p>
+            <p class="price">AWG 150</p>
+            <p class="price-unit">Per month</p>
+            <p class="plan-note">Eight sessions a month, about twice a week. A steady routine that keeps you moving.</p>
+            <button type="button" class="btn btn-outline" data-membership="monthly-8x">Pay Now</button>
+          </article>
+          <article class="plan">
+            <p class="plan-type">12x per Month</p>
+            <p class="price">AWG 175</p>
+            <p class="price-unit">Per month</p>
+            <p class="plan-note">Twelve sessions a month, about three times a week, for consistent progress.</p>
+            <button type="button" class="btn btn-outline" data-membership="monthly-12x">Pay Now</button>
           </article>
           <article class="plan featured" data-badge="Most Popular">
-            <p class="plan-type">Monthly Unlimited</p>
-            <p class="price">AWG 00</p>
+            <p class="plan-type">Unlimited</p>
+            <p class="price">AWG 225</p>
             <p class="price-unit">Per month</p>
-            <p class="plan-note">Unlimited group classes, full gym floor access and a free fitness assessment.</p>
+            <p class="plan-note">Train as often as you like, every day we're open.</p>
             <button type="button" class="btn btn-primary" data-membership="monthly-unlimited">Pay Now</button>
           </article>
           <article class="plan">
-            <p class="plan-type">3x per Week</p>
-            <p class="price">AWG 00</p>
-            <p class="price-unit">Per month</p>
-            <p class="plan-note">Three classes every week plus gym floor access. Great for a steady routine.</p>
-            <button type="button" class="btn btn-outline" data-membership="monthly-3x">Pay Now</button>
+            <p class="plan-type">Day Pass</p>
+            <p class="price">AWG 35</p>
+            <p class="price-unit">Single day</p>
+            <p class="plan-note">One day of training. Perfect for visitors or trying us out. No commitment.</p>
+            <button type="button" class="btn btn-outline" data-membership="day-pass">Pay Now</button>
           </article>
         </div>
-        <div class="notice">
+        <div class="notice"><span class="star" aria-hidden="true"></span><p>
           Pay online securely with <strong>Sentoo</strong>, or pay at the front desk. Questions about memberships?
-          <a href="#contact">Get in touch</a>.
+          <a href="#contact">Get in touch</a>.</p>
         </div>
       </div>
     </section>
@@ -221,7 +231,6 @@
         <div class="section-head">
           <p class="eyebrow">Meet The Team</p>
           <h2>Our Trainers</h2>
-          <div class="divider"></div>
         </div>
         <div class="trainers">
           <article class="trainer">
@@ -262,7 +271,6 @@
         <div class="section-head">
           <p class="eyebrow">Find Us</p>
           <h2>Contact &amp; Location</h2>
-          <div class="divider"></div>
         </div>
         <div class="contact">
           <div class="contact-info">
@@ -331,7 +339,7 @@
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
     <div class="container footer-inner">
-      <p><span class="red">RED STAR</span> LIONS &nbsp;·&nbsp; &copy; <span id="year"></span></p>
+      <p><span class="star" aria-hidden="true"></span><span><span class="red">RED STAR</span> LIONS &nbsp;·&nbsp; &copy; <span id="year"></span></span></p>
       <div class="socials">
         <a href="#" aria-label="Instagram">Instagram</a>
         <a href="#" aria-label="Facebook">Facebook</a>
@@ -346,7 +354,6 @@
       <button type="button" class="pay-close" id="payClose" aria-label="Close">&times;</button>
       <p class="eyebrow">Membership</p>
       <h2 id="payTitle">Pay your membership</h2>
-      <div class="divider"></div>
       <label>
         Full name
         <input type="text" name="name" autocomplete="name" required />
@@ -358,9 +365,11 @@
       <label>
         Membership
         <select name="membershipId" id="payPlan" required>
-          <option value="drop-in">Drop-in Class</option>
-          <option value="monthly-unlimited">Monthly Unlimited</option>
-          <option value="monthly-3x">3x per Week</option>
+          <option value="monthly-4x">4x per month — 120,- AWG</option>
+          <option value="monthly-8x">8x per month — 150,- AWG</option>
+          <option value="monthly-12x">12x per month — 175,- AWG</option>
+          <option value="monthly-unlimited">Unlimited — 225,- AWG</option>
+          <option value="day-pass">Day Pass — 35,- AWG</option>
         </select>
       </label>
       <button type="submit" class="btn btn-primary" id="paySubmit">Pay with Sentoo</button>
