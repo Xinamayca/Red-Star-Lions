@@ -892,3 +892,4 @@ h3 { font-size: .92rem; line-height: 1.4; margin-bottom: .6rem; }
 .classes-grid .plan-photo { aspect-ratio: 16 / 10; }
 .classes-grid .plan-type { margin-bottom: 0; }
 .classes-grid .class-when { margin: .45rem 0 .8rem; }
+.page-hero .di-sub { font-size: clamp(1rem, 1.6vw, 1.25rem); margin-top: .7rem; }
