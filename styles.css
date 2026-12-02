@@ -894,3 +894,29 @@ h3 { font-size: .92rem; line-height: 1.4; margin-bottom: .6rem; }
 .classes-grid .class-when { margin: .45rem 0 .8rem; }
 .page-hero .di-sub { font-size: clamp(1rem, 1.6vw, 1.25rem); margin-top: .7rem; }
 .di-sub .di-white { color: var(--light); }
+/* ---------- Events page ---------- */
+.page-hero + #upcoming { padding-top: 4rem; }
+.events { display: grid; gap: 1rem; }
+.event {
+  display: grid; grid-template-columns: 110px 1fr auto; gap: 2rem; align-items: center;
+  padding: 1.6rem 1.8rem; border: 1px solid var(--line); border-radius: var(--radius);
+  background: rgba(255, 255, 255, .03); transition: border-color .3s;
+}
+.event:hover { border-color: rgba(237, 28, 36, .5); }
+.event-date { margin: 0; text-align: center; padding-right: 1.6rem; border-right: 1px solid var(--line); }
+.event-date strong { display: block; font-family: var(--font-head); font-weight: 400; font-size: 2.4rem; line-height: 1; color: var(--red); }
+.event-date span { display: block; margin-top: .5rem; font-size: .75rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--grey); }
+.event h3 { position: relative; padding-left: .9em; font-size: 1.1rem; line-height: 1.2; }
+.event h3::before { content: ""; position: absolute; left: 0; top: 50%; width: .32em; height: .85em; background: var(--red); transform: translateY(-50%) skewX(-18deg); }
+.event-meta { margin: .5rem 0 .6rem; font-size: .72rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--grey); }
+.event-body p:last-child { color: #bbb; line-height: 1.6; max-width: 640px; }
+.event .btn { min-width: 160px; }
+@media (max-width: 760px) {
+  .event { grid-template-columns: 80px 1fr; gap: 1.2rem; padding: 1.3rem; }
+  .event-date { padding-right: 1rem; }
+  .event-date strong { font-size: 1.9rem; }
+  .event .btn { grid-column: 1 / -1; }
+}
+.events-gallery { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 240px; gap: 10px; }
+@media (max-width: 900px) { .events-gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; } }
+.events-gallery .g-item figcaption { color: var(--light); }
