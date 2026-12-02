@@ -920,3 +920,14 @@ h3 { font-size: .92rem; line-height: 1.4; margin-bottom: .6rem; }
 .events-gallery { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 240px; gap: 10px; }
 @media (max-width: 900px) { .events-gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; } }
 .events-gallery .g-item figcaption { color: var(--light); }
+/* Events on phones: date on its own line above the event */
+@media (max-width: 760px) {
+  .event { grid-template-columns: 1fr; gap: 1rem; padding: 1.4rem 1.3rem; }
+  .event-date { display: flex; align-items: baseline; gap: .6rem; text-align: left; padding: 0 0 .9rem; border-right: 0; border-bottom: 1px solid var(--line); }
+  .event-date strong { font-size: 1.7rem; }
+  .event-date span { margin-top: 0; }
+  .event .btn { grid-column: auto; }
+}
+/* Drop-In and Membership: less space between the header and the cards */
+.page-hero + #passes, .page-hero + #pricing { padding-top: 3rem; padding-bottom: 4.5rem; }
+.page-hero + #programs { padding-top: 3rem; padding-bottom: 4.5rem; }
